@@ -20,6 +20,7 @@ sit in their real locations. Only files that were explicitly added are tracked.
 | `.config/omarchy/plugins/tobin-omarchy.workspaces/` | Workspace widget that shows only the current workspace |
 | `.config/omarchy/themed/shell.toml.tpl` | Shell theme template override: translucent menus, popups and notifications |
 | `.config/fastfetch/config.jsonc` | fastfetch layout from the old setup |
+| `.config/nvim/` | LazyVim config carried over from `master` (extras, plugins, keymaps) on top of Omarchy's theme hot-reload |
 | `.config/systemd/user/aether-wallpaper-watch.service` | Recolors the Aether theme when the wallpaper changes |
 | `.local/bin/` | `wallpaper-theme`, `aether-wallpaper-watch`, `claude-scratchpad`, `dotsync`, `bar-cpu`, `bar-mem` |
 | `.bashrc` | Aliases on top of Omarchy's shell defaults |
