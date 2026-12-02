@@ -68,4 +68,5 @@ hl.on("window.open", function(w)
 end)
 
 _G.float_mode_toggle = toggle
-o.bind("SUPER + grave", "Toggle workspace float mode", toggle)
+-- Replaces Omarchy's default SUPER + ` (Quake console, which spawns the agent).
+o.rebind("SUPER + grave", "Toggle workspace float mode", toggle)
